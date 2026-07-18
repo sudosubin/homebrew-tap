@@ -1,17 +1,13 @@
-# check-jsonschema homebrew tap
+# homebrew-tap
 
-Read the source code at [check-jsonschema](https://github.com/python-jsonschema/check-jsonschema).
+Homebrew formulae for [@sudosubin](https://github.com/sudosubin)'s projects.
 
-## Use
-
-To add tap to your brew, run:
+## Installation
 
 ```sh
-brew tap sudosubin/check-jsonschema
+brew install sudosubin/tap/<formula>
 ```
 
-To install check-jsonschema, run:
+## License
 
-```sh
-brew install check-jsonschema
-```
+MIT, see [LICENSE](./LICENSE).

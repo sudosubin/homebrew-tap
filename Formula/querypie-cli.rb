@@ -1,25 +1,25 @@
 class QuerypieCli < Formula
   desc "Query QueryPie databases from the terminal with webview authentication."
   homepage "https://github.com/sudosubin/querypie-cli"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.2/querypie-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "49653f2d800624b04154bb56349766767bb51a4fdce6ee2dd8a40a6ed337c47f"
+      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.3/querypie-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "fd0f4a6783d578c60852b95116dff40623597d15d2cb14429831cf1fcaf5cd83"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.2/querypie-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "9ff744f32511d90336841e81fe75d6b210082708d136a8a77bea13d96e5b56de"
+      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.3/querypie-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "642e92fe3d3a4574d59c00626fe5ba04532d23bbd2bf3423a6434ac85fdfdf7c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.2/querypie-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5fdcc6918a4fd33600d90453a20829c80a227a719b0e24486d739adaacffbdb9"
+      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.3/querypie-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "208d9d4f8dbe33d9a0e4a733be4056f6130e5ee1560c6c71d5ba752924af7cc1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.2/querypie-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "729a2aaab241ad9f06fa3dd00c9932dd157fc8330baff1d9e33fb0e74cca50a5"
+      url "https://github.com/sudosubin/querypie-cli/releases/download/v0.2.3/querypie-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c1ab98515ab72d914429335436a92692382a5243de20ec5b7972f4145557573c"
     end
   end
   license "MIT"

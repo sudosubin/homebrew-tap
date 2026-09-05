@@ -1,25 +1,25 @@
 class FigmaAgent < Formula
   desc "Local font helper for Figma, Linux and macOS"
   homepage "https://github.com/sudosubin/figma-agent"
-  version "0.2.4"
+  version "0.2.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.4/figma-agent-aarch64-apple-darwin.tar.xz"
-      sha256 "288fcb85918b2fb182a057e2fb3b20c4ce40909f38511ffae9c9e850ed01cb02"
+      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.5/figma-agent-aarch64-apple-darwin.tar.xz"
+      sha256 "d3781b0d3cfb1d6e4c2fd4c9bd83b92431a03fd3ddc752d7298b627fd8280811"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.4/figma-agent-x86_64-apple-darwin.tar.xz"
-      sha256 "1202a7f7057e68270f7364459a7779457dd13ca00636c8081d4ddbb0b3d7c6b1"
+      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.5/figma-agent-x86_64-apple-darwin.tar.xz"
+      sha256 "4053c9b7f53976abb7849b0372aa729eeef90324fe9a19c3c204f579c23b3d58"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.4/figma-agent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "298c50dd920bc158e98d90f231d26802bcb318f0afdfd71a89b329d0e98900ef"
+      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.5/figma-agent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "aec4845d90a774872e3c8d4e03a326cc42a8a0fc76df5a652a5802ff526e2692"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.4/figma-agent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e41baa501e326b50bcb246cbede9166b71fdf94f3349f1b0128a50301848c8a0"
+      url "https://github.com/sudosubin/figma-agent/releases/download/v0.2.5/figma-agent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7a3d49b04c2a31c4ec95a3603db400b1a28612284c054f94cae52c99b35a02c4"
     end
   end
   license "MIT"
@@ -49,10 +49,18 @@ class FigmaAgent < Formula
   end
 
   def install
-    bin.install "figma-agent" if OS.mac? && Hardware::CPU.arm?
-    bin.install "figma-agent" if OS.mac? && Hardware::CPU.intel?
-    bin.install "figma-agent" if OS.linux? && Hardware::CPU.arm?
-    bin.install "figma-agent" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "figma-agent"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "figma-agent"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "figma-agent"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "figma-agent"
+    end
 
     install_binary_aliases!
 

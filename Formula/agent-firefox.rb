@@ -1,28 +1,28 @@
 class AgentFirefox < Formula
   desc "Let an AI agent operate selected tabs in your own Firefox profile"
   homepage "https://github.com/sudosubin/agent-firefox"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.2/agent-firefox-aarch64-apple-darwin.tar.xz"
-      sha256 "f949ab64724e5486a8f8e8da7e0adbe839c592d5d304165be3947d9938deb345"
+      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.3/agent-firefox-aarch64-apple-darwin.tar.xz"
+      sha256 "d863b4d69fe525ccf543eb5ac852814b4c86887d8e33bdb285400db0d7ab782a"
     end
     on_intel do
-      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.2/agent-firefox-x86_64-apple-darwin.tar.xz"
-      sha256 "056f6c9bdf59a8b317c9c50319c47e714187810ced432971940e80fbdfcb5c3c"
+      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.3/agent-firefox-x86_64-apple-darwin.tar.xz"
+      sha256 "354dbd8fdfa13fea77d904826d77fd401c916b7fc759a0f0ce0cee6831e5c2dc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.2/agent-firefox-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "79b3012aa6c68efe746e45bcf224019f8cc1a85fed1d76355e50d1876554a3f5"
+      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.3/agent-firefox-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "214304ad7e814c9ffe823ba59f665729349d66ce7439df02e51b1d02a39e0872"
     end
     on_intel do
-      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.2/agent-firefox-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0b682460d5b86a584f566a63852a301b4e2939a6014c300d0cab89925ef569b2"
+      url "https://github.com/sudosubin/agent-firefox/releases/download/v0.1.3/agent-firefox-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f813425c23437f7cb450c2dc6484cbbca497a774f63d0b6a65f0f1ba85a38e17"
     end
   end
 
